@@ -4,7 +4,7 @@ import oxirgiRasm from "../assets/tel.svg"
 const Footer = () => {
   return (
     <div>
-      <footer className='max-w-[1800px] m-auto'>
+      <footer className='max-w-[100px] m-auto'>
 <div className='flex items-center'>
 <img src={oxirgiRasm} alt="" className='w-[500px]'/>
 <div>
